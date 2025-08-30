@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores Auténticos - Restaurante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"> </head>
+<body>
+    <nav class="navbar fixed top-0 w-full z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold playfair text-gray-800">
+                    Sabores Auténticos
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-700 hover:text-yellow-600 transition-colors font-medium">Inicio</a>
+                    <a href="#nosotros" class="text-gray-700 hover:text-yellow-600 transition-colors font-medium">Nosotros</a>
+                    <a href="#menu" class="text-gray-700 hover:text-yellow-600 transition-colors font-medium">Menú</a>
+                    <a href="#testimonios" class="text-gray-700 hover:text-yellow-600 transition-colors font-medium">Testimonios</a>
+                    <a href="#contacto" class="text-gray-700 hover:text-yellow-600 transition-colors font-medium">Contacto</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+                
+                <div id="mobile-menu" class="mobile-menu">
+                    <div class="px-4 py-2">
+                        <a href="#inicio" class="block py-2 text-gray-700 hover:text-yellow-600">Inicio</a>
+                        <a href="#nosotros" class="block py-2 text-gray-700 hover:text-yellow-600">Nosotros</a>
+                        <a href="#menu" class="block py-2 text-gray-700 hover:text-yellow-600">Menú</a>
+                        <a href="#testimonios" class="block py-2 text-gray-700 hover:text-yellow-600">Testimonios</a>
+                        <a href="#contacto" class="block py-2 text-gray-700 hover:text-yellow-600">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-section">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/116ca99b-511b-4023-ab64-a5de82bed53b.png" alt="Elegant restaurant interior with warm lighting, wooden tables, comfortable chairs, and a modern kitchen visible in the background with chefs preparing gourmet dishes" class="hero-bg">
+        <div class="container mx-auto px-4 relative z-10">
+            <h1 class="text-5xl md:text-6xl font-bold playfair mb-6 animate-fade-in">
+                Sabores Auténticos
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 animate-fade-in" style="animation-delay: 0.3s;">
+                Donde cada plato cuenta una historia única
+            </p>
+            <a href="#menu" class="btn-primary animate-fade-in" style="animation-delay: 0.6s;">
+                Ver Nuestro Menú
+            </a>
+        </div>
+    </section>
+
+    <section id="nosotros" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in">
+                    <h2 class="section-title playfair">Nuestra Historia</h2>
+                    <p class="text-lg mb-6 text-gray-600">
+                        Desde 1985, Sabores Auténticos ha sido el hogar de la gastronomía tradicional con un toque moderno. 
+                        Nuestros chefs combinan recetas ancestrales con técnicas contemporáneas para crear experiencias culinarias inolvidables.
+                    </p>
+                    <p class="text-lg mb-8 text-gray-600">
+                        Utilizamos únicamente ingredientes frescos y locales, trabajando directamente con productores de la región 
+                        para garantizar la más alta calidad en cada platillo que servimos.
+                    </p>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-3xl font-bold text-yellow-600 playfair">38+</div>
+                            <div class="text-gray-600">Años de Experiencia</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-yellow-600 playfair">50+</div>
+                            <div class="text-gray-600">Platos Únicos</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-yellow-600 playfair">10k+</div>
+                            <div class="text-gray-600">Clientes Felices</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="animate-fade-in">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/508e4b59-ccba-4bc4-b204-3e5a611548ff.png" alt="Professional chef in white uniform carefully plating an elegant dish in a modern restaurant kitchen with stainless steel equipment and fresh ingredients visible" class="rounded-lg shadow-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="section-title playfair">Nuestro Menú</h2>
+                <p class="section-subtitle">Descubre nuestra selección de platillos cuidadosamente preparados</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="menu-card animate-fade-in">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1b900e01-4869-471a-a492-3ead1fdcede5.png" alt="Grilled salmon fillet with golden crispy skin, served with roasted vegetables, lemon wedges and fresh herbs on a white ceramic plate" class="menu-item-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 playfair">Salmón a la Parrilla</h3>
+                        <p class="text-gray-600 mb-4">Salmón fresco con vegetales de temporada y salsa de hierbas finas</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-yellow-600">$28</span>
+                            <button class="btn-primary text-sm px-4 py-2">Ordenar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in" style="animation-delay: 0.2s;">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/11dd9fe3-2b4c-49cf-94b2-003bdf8d7d7a.png" alt="Tender beef steak cooked to perfection with grill marks, accompanied by truffle mashed potatoes and asparagus spears on an elegant black plate" class="menu-item-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 playfair">Filete de Res Premium</h3>
+                        <p class="text-gray-600 mb-4">Corte premium con puré de trufa y espárragos al vapor</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-yellow-600">$35</span>
+                            <button class="btn-primary text-sm px-4 py-2">Ordenar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in" style="animation-delay: 0.4s;">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/75371376-7d62-4e43-ad50-39ce4b936c97.png" alt="Creamy seafood risotto with shrimp, scallops and mussels, garnished with fresh parsley and parmesan cheese in a white bowl" class="menu-item-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 playfair">Risotto de Mariscos</h3>
+                        <p class="text-gray-600 mb-4">Arroz cremoso con mariscos frescos del día y azafrán</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-yellow-600">$24</span>
+                            <button class="btn-primary text-sm px-4 py-2">Ordenar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in" style="animation-delay: 0.6s;">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e0c1f7bb-60ff-4e8f-a69e-3ba849a3be3e.png" alt="Pan-seared duck breast sliced and fanned out, served with orange glaze, wild rice pilaf and roasted root vegetables on a rustic wooden plate" class="menu-item-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 playfair">Pato Confitado</h3>
+                        <p class="text-gray-600 mb-4">Pato en su jugo con reducción de naranja y arroz salvaje</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-yellow-600">$32</span>
+                            <button class="btn-primary text-sm px-4 py-2">Ordenar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in" style="animation-delay: 0.8s;">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5515f2b5-9280-4f41-9947-121511dbbc3e.png" alt="Homemade pasta with rich tomato sauce, fresh basil leaves, cherry tomatoes, and grated parmesan cheese, served in a traditional Italian ceramic bowl" class="menu-item-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 playfair">Pasta Della Casa</h3>
+                        <p class="text-gray-600 mb-4">Pasta artesanal con salsa de tomate San Marzano y albahaca fresca</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-yellow-600">$18</span>
+                            <button class="btn-primary text-sm px-4 py-2">Ordenar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in" style="animation-delay: 1s;">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/256aaa10-155d-4a1e-9294-3728b79fbb58.png" alt="Decadent chocolate lava cake with molten center flowing out, topped with vanilla ice cream, fresh berries and mint leaves on an elegant dessert plate" class="menu-item-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 playfair">Volcán de Chocolate</h3>
+                        <p class="text-gray-600 mb-4">Bizcocho de chocolate tibio con helado de vainilla</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-yellow-600">$12</span>
+                            <button class="btn-primary text-sm px-4 py-2">Ordenar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="section-title playfair">Lo Que Dicen Nuestros Clientes</h2>
+                <p class="section-subtitle">Experiencias auténticas de quienes nos han visitado</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card animate-fade-in">
+                    <div class="star-rating mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4 italic">
+                        "Una experiencia culinaria excepcional. Cada plato es una obra de arte y los sabores son increíbles. 
+                        El servicio es impecable y el ambiente es perfecto para una cena especial."
+                    </p>
+                    <div class="font-bold">María González</div>
+                    <div class="text-gray-500 text-sm">Cliente Frecuente</div>
+                </div>
+
+                <div class="testimonial-card animate-fade-in" style="animation-delay: 0.3s;">
+                    <div class="star-rating mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4 italic">
+                        "Sabores Auténticos se ha convertido en nuestro lugar favorito para celebraciones. 
+                        La calidad de los ingredientes y la presentación de los platos es simplemente espectacular."
+                    </p>
+                    <div class="font-bold">Carlos Mendoza</div>
+                    <div class="text-gray-500 text-sm">Crítico Gastronómico</div>
+                </div>
+
+                <div class="testimonial-card animate-fade-in" style="animation-delay: 0.6s;">
+                    <div class="star-rating mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4 italic">
+                        "El mejor restaurante de la ciudad sin duda. Los chefs realmente entienden de cocina y 
+                        cada visita es una nueva aventura gastronómica. Altamente recomendado."
+                    </p>
+                    <div class="font-bold">Ana Rodríguez</div>
+                    <div class="text-gray-500 text-sm">Empresaria Local</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-info">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold playfair mb-4">Visítanos</h2>
+                <p class="text-xl opacity-90">Te esperamos para vivir una experiencia gastronómica única</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="animate-fade-in">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Dirección</h3>
+                    <p class="opacity-90">
+                        Av. Gastronómica 123<br>
+                        Centro Histórico<br>
+                        Ciudad Gourmet
+                    </p>
+                </div>
+
+                <div class="animate-fade-in" style="animation-delay: 0.3s;">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Teléfono</h3>
+                    <p class="opacity-90">
+                        +52 (555) 123-4567<br>
+                        +52 (555) 987-6543
+                    </p>
+                </div>
+
+                <div class="animate-fade-in" style="animation-delay: 0.6s;">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Horarios</h3>
+                    <p class="opacity-90">
+                        Lun - Dom: 12:00 - 23:00<br>
+                        Reservaciones requeridas
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="tel:+525551234567" class="btn-primary bg-white text-purple-600 mr-4">
+                    <i class="fas fa-phone mr-2"></i>Llamar Ahora
+                </a>
+                <a href="#" class="btn-primary bg-transparent border-2 border-white">
+                    <i class="fas fa-calendar mr-2"></i>Hacer Reservación
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold playfair mb-4">Sabores Auténticos</h3>
+                    <p class="opacity-80">
+                        Creando experiencias gastronómicas memorables desde 1985.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 opacity-80">
+                        <li><a href="#inicio" class="hover:text-yellow-400 transition-colors">Inicio</a></li>
+                        <li><a href="#nosotros" class="hover:text-yellow-400 transition-colors">Nosotros</a></li>
+                        <li><a href="#menu" class="hover:text-yellow-400 transition-colors">Menú</a></li>
+                        <li><a href="#contacto" class="hover:text-yellow-400 transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Servicios</h4>
+                    <ul class="space-y-2 opacity-80">
+                        <li>Cenas Privadas</li>
+                        <li>Eventos Especiales</li>
+                        <li>Catering</li>
+                        <li>Reservaciones</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Síguenos</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition-colors">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-8 text-center opacity-80">
+                <p>© 2024 Sabores Auténticos. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling para navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('active');
+        });
+
+        // Cerrar menú móvil al hacer click en un enlace
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // Animación de elementos al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos con animación
+        document.querySelectorAll('.animate-fade-in').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Funcionalidad para botones de "Ordenar"
+        document.querySelectorAll('.menu-card button').forEach(button => {
+            button.addEventListener('click', function() {
+                const menuItem = this.closest('.menu-card').querySelector('h3').textContent;
+                const price = this.closest('.menu-card').querySelector('.text-yellow-600').textContent;
+                
+                // Simulación de agregar al carrito
+                this.textContent = 'Agregado!';
+                this.style.background = '#10b981';
+                
+                setTimeout(() => {
+                    this.textContent = 'Ordenar';
+                    this.style.background = '';
+                }, 2000);
+                
+                // Mostrar notificación
+                showNotification(`${menuItem} agregado al carrito - ${price}`);
+            });
+        });
+
+        // Función para mostrar notificaciones
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'fixed top-20 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50 transform translate-x-full transition-transform duration-300';
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(0)';
+            }, 100);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(full)';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+
+        // Efecto parallax suave para hero section
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const heroImg = document.querySelector('.hero-bg');
+            if (heroImg) {
+                heroImg.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Contador animado para estadísticas
+        function animateCounters() {
+            const counters = document.querySelectorAll('.text-3xl.font-bold.text-yellow-600');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.textContent);
+                const increment = target / 100;
+                let current = 0;
+                
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        counter.textContent = Math.floor(current) + '+';
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target + '+';
+                    }
+                };
+                
+                // Iniciar animación cuando el elemento sea visible
+                const counterObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            updateCounter();
+                            counterObserver.unobserve(entry.target);
+                        }
+                    });
+                });
+                
+                counterObserver.observe(counter);
+            });
+        }
+
+        // Inicializar contadores cuando la página carga
+        document.addEventListener('DOMContentLoaded', animateCounters);
+
+        // Preloader simple
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.3s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
